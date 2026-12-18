@@ -18,6 +18,7 @@ function NavBar() {
             width='100vw'
             position='absolute'
             justifyContent='space-between'
+            bg='#00000090'
         >
             <Box margin='4'>
                 Toya Rosuello
