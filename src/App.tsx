@@ -1,6 +1,10 @@
+import NavBar from "./components/ui/nav-bar"
+
 function App() {
   return (
-    <>Here</>
+    <>
+      <NavBar/>
+    </>
   )
 }
 
