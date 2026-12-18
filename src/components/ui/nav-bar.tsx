@@ -1,9 +1,9 @@
 import { Box, Flex, GridItem, Link, SimpleGrid, type GridItemProps, type LinkProps } from "@chakra-ui/react";
 
-function NavElement(props: { linkProps?: LinkProps } & GridItemProps) {
+function NavElement(props: { margin?: number, linkProps?: LinkProps } & GridItemProps) {
     const { children, linkProps } = props
     return (
-        <GridItem margin="4" {...props}>
+        <GridItem margin={4} {...props}>
             <Link {...linkProps} >
                 {children}
             </Link>
@@ -11,7 +11,12 @@ function NavElement(props: { linkProps?: LinkProps } & GridItemProps) {
     )
 }
 
-function NavBar() {
+type NavBarProps = {
+    height?: number
+}
+
+function NavBar(props: NavBarProps ) {
+    const { height = '10vh' } = props
     return (
         <Flex
             flexDirection='row'
@@ -19,8 +24,9 @@ function NavBar() {
             position='absolute'
             justifyContent='space-between'
             bg='#00000090'
+            height={height}
         >
-            <Box margin='4'>
+            <Box margin={4}>
                 Toya Rosuello
             </Box>
             <SimpleGrid columns={3}>
