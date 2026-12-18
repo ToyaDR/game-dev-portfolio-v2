@@ -1,21 +1,28 @@
-import { Box, Flex, GridItem, SimpleGrid } from "@chakra-ui/react"
+import { Box, Flex, Text } from "@chakra-ui/react"
 
 function About() {
     return (
-        <>
+        <Flex alignItems='center' flexDir='column' gap={4}>
+            <Text>
+                About
+            </Text>
             <Box height='120px' width='120px' bgColor='#00000090'>
                 Placeholder
             </Box>
-            <Flex alignItems='start' flexDir='column'>
-                <SimpleGrid columns={2}>
-                    <GridItem textAlign='start' colSpan={{ base: 1, md: 1}}>
-                        About
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam quis faucibus lorem. Quisque metus diam, tincidunt nec ultrices quis, ultrices in orci. Nullam sed vehicula nunc, vitae bibendum libero. Mauris quam elit, vestibulum nec blandit et, rhoncus nec quam. Phasellus eget ante vitae nunc consectetur venenatis et non quam. In hac habitasse platea dictumst. Fusce arcu massa, faucibus vitae commodo et, laoreet non turpis. Pellentesque hendrerit scelerisque gravida. Phasellus et fermentum neque, sed aliquet odio. Duis cursus vulputate purus mattis finibus.
-                    </GridItem>
-                    <GridItem colSpan={{ base: 1, md: 1}}>Tools</GridItem>
-                </SimpleGrid>
-            </Flex>
-        </>
+            <Text>
+                Hi, I'm Toya! I'm a game designer and developer focusing on technical game system design and gameplay programming. 
+                I hope to use my strong technical foundation and analytical problem solving skills to create immersive and fun gameplay experiences.
+            </Text>
+            <Text>
+                Education
+            </Text>
+            <Text>
+                B.S. in Computer Science, minor in Game Design from Carnegie Mellon University
+            </Text>
+            <Text>
+                Certificate of Game Design from University of Washington's Professional and Continuing Education program
+            </Text>
+        </Flex>
     )
 }
 

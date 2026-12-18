@@ -1,28 +1,11 @@
-import { Box, GridItem, SimpleGrid } from "@chakra-ui/react"
+import { Box, GridItem, SimpleGrid, Text } from "@chakra-ui/react"
 
-type Project = {
+export type Project = {
     title: String,
     link: String,
     img: String
 }
 
-const projects: Project[] = [
-    {
-        title: 'Stellar Slingshot',
-        link: 'https://3beansoup.itch.io/space-arcade',
-        img: "placeholder"
-    },
-    {
-        title: 'The Gathering 5e Module',
-        link: 'https://3beansoup.itch.io/space-arcade',
-        img: "placeholder"
-    },
-    {
-        title: 'Cannery Row',
-        link: 'https://3beansoup.itch.io/space-arcade',
-        img: "placeholder"
-    },
-]
 
 type ProjectTilePropsType = {
     project: Project
@@ -40,10 +23,12 @@ function ProjectTile(props: ProjectTilePropsType) {
     )
 }
 
-function Projects() {
+function Projects({ title, projects }: { title: String, projects: Project[]}) {
     return (
         <>
-            Projects
+            <Text>
+                {title}
+            </Text>
             <SimpleGrid minChildWidth='md'>
             {
                 projects.map(project => (

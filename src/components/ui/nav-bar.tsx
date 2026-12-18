@@ -16,15 +16,16 @@ type NavBarProps = {
 }
 
 function NavBar(props: NavBarProps ) {
-    const { height = '10vh' } = props
+    const { height = '5vh' } = props
     return (
         <Flex
             flexDirection='row'
             width='100vw'
-            position='absolute'
+            position='fixed'
             justifyContent='space-between'
             bg='#00000090'
             height={height}
+            zIndex={100}
         >
             <Box margin={4}>
                 Toya Rosuello
@@ -33,8 +34,11 @@ function NavBar(props: NavBarProps ) {
                 <NavElement linkProps={{ href: '#about' }} colSpan={{ base: 1, md: 1 }}>
                     About
                 </NavElement>
-                <NavElement linkProps={{ href: '#projects' }} colSpan={{ base: 1, md: 1 }}>
-                    Projects
+                <NavElement linkProps={{ href: '#video-games' }} colSpan={{ base: 1, md: 1 }}>
+                    Video Games
+                </NavElement>
+                <NavElement linkProps={{ href: '#ttrpgs' }} colSpan={{ base: 1, md: 1 }}>
+                    TTRPGs
                 </NavElement>
                 <NavElement linkProps={{ href: '#resume' }} colSpan={{ base: 1, md: 1 }}>
                     Resume
