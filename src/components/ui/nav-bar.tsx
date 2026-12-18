@@ -1,12 +1,12 @@
-import { Box, Button, Container, Flex, GridItem, SimpleGrid, type GridItemProps } from "@chakra-ui/react";
+import { Box, Flex, GridItem, Link, SimpleGrid, type GridItemProps, type LinkProps } from "@chakra-ui/react";
 
-function NavElement(props: GridItemProps) {
-    const { children } = props
+function NavElement(props: { linkProps?: LinkProps } & GridItemProps) {
+    const { children, linkProps } = props
     return (
         <GridItem margin="4" {...props}>
-            <Button>
+            <Link {...linkProps} >
                 {children}
-            </Button>
+            </Link>
         </GridItem>
     )
 }
@@ -23,13 +23,13 @@ function NavBar() {
                 Toya Rosuello
             </Box>
             <SimpleGrid columns={3}>
-                <NavElement colSpan={{ base: 1, md: 1 }}>
+                <NavElement linkProps={{ href: '#about' }} colSpan={{ base: 1, md: 1 }}>
                     About
                 </NavElement>
-                <NavElement colSpan={{ base: 1, md: 1 }}>
+                <NavElement linkProps={{ href: '#projects' }} colSpan={{ base: 1, md: 1 }}>
                     Projects
                 </NavElement>
-                <NavElement colSpan={{ base: 1, md: 1 }}>
+                <NavElement linkProps={{ href: '#resume' }} colSpan={{ base: 1, md: 1 }}>
                     Resume
                 </NavElement>
             </SimpleGrid>
