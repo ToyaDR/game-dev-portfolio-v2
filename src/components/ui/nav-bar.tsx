@@ -30,7 +30,7 @@ function NavBar(props: NavBarProps ) {
             <Box margin={4}>
                 Toya Rosuello
             </Box>
-            <SimpleGrid columns={3}>
+            <SimpleGrid columns={4}>
                 <NavElement linkProps={{ href: '#about' }} colSpan={{ base: 1, md: 1 }}>
                     About
                 </NavElement>
